@@ -2,4 +2,4 @@
 
 | Branch | State | What |
 |---|---|---|
-| `feat/portfolio` | testing | First version of the intro page |
+| `feat/portfolio` | ready | First version of the intro page |
